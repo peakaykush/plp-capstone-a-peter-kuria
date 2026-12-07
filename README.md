@@ -47,7 +47,16 @@
 
 ---
 
-## 5. Repository Structure
+## 5. Live Video Presentation
+
+Watch the full 10-minute Demo Day presentation (executive story + live code & SQL walk-through) on Loom:
+
+* **Video Link:** [Duka Electronics Kenya Capstone Presentation (Loom)](https://www.loom.com/share/0fb005aa34ea47b7849a17918d9d303b)
+* **Direct URL:** https://www.loom.com/share/0fb005aa34ea47b7849a17918d9d303b
+
+---
+
+## 6. Repository Structure
 
 ```text
 plp-capstone-a-peter-kuria/
@@ -77,7 +86,7 @@ plp-capstone-a-peter-kuria/
 
 ---
 
-## 6. How to Run Reproducibly
+## 7. How to Run Reproducibly
 
 ```bash
 # 1. Clone the repository
@@ -95,7 +104,7 @@ jupyter nbconvert --to notebook --execute --inplace notebooks/03_analysis.ipynb
 
 ---
 
-## 7. Author Details
+## 8. Author Details
 
 * **Name:** Peter Kuria
 * **Cohort:** 1 milliondevs 2026 Data Analytics
