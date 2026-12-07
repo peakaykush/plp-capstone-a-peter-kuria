@@ -1,0 +1,15 @@
+# Databases & generated data caches
+*.db
+*.sqlite
+*.sqlite3
+data/raw/*.csv
+data/clean/*.csv
+
+# Python caches
+__pycache__/
+*.py[cod]
+*$py.class
+.ipynb_checkpoints/
+.pytest_cache/
+.DS_Store
+Thumbs.db
